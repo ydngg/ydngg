@@ -1,7 +1,11 @@
 <div align="center">
 
 # Daniel
+<br/>
 
+<img src="https://github.com/ydngg.png" alt="Profile Picture" width="150" height="150" style="border-radius: 50%; object-fit: cover; border: 3px solid #3B82F6;" />
+
+<br/>
 <br/>
 
 [![Typing SVG](https://readme-typing-svg.demolab.com?font=Fira+Code&size=28&pause=1200&color=3B82F6&center=true&vCenter=true&width=900&lines=Discord+Developer;Backend+Developer;Automation+Engineer;Node.js+%7C+TypeScript+%7C+Lua)](https://git.io/typing-svg)
